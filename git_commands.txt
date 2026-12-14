@@ -1,0 +1,31 @@
+    1  git --version
+    2  ls
+    3  pwd
+    4  pwd
+    5  ls
+    6  git --version
+    7  ls
+    8  pwdd
+    9  pwd
+   10  git config --global user.name "ASH-Tech616"
+   11  git config --global user.email "iamashwani1606@gmail.com"
+   12  git config --list
+   13  ls
+   14  ls -l
+   15  ls -a
+   16  git init
+   17  ls -a
+   18  rm testing.py 
+   19  git init
+   20  ls -a
+   21  clear
+   22  git status
+   23  git status
+   24  git status
+   25  clear
+   26  git add testing.py 
+   27  git status
+   28  git commit -m "Added this test file just for fun"
+   29  git status
+   30  clear
+   31  history
