@@ -1,0 +1,27 @@
+ 1* 
+    2  ls
+    3  pwd
+    4  pwd
+    5  ls
+    6  git --version
+    7  ls
+    8  pwdd
+    9  pwd
+   10  git config --global user.name "ASH-Tech616"
+   11  git config --global user.email "iamashwani1606@gmail.com"
+   12  git config --list
+   13  git history
+   14  git add .
+   15  git commint -m "lets add this here"
+   16  git stauts
+   17  git status
+   18  git commit -m "lets add this here"
+   19  git remote -v
+   20  git push origin main
+   21  clear
+   22  git clone https://github.com/ritujaglan-g/websitee.git
+   23  rm websitee/
+   24  rm -rf websitee/
+   25  git branch
+   26  git history
+   27  history
