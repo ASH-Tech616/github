@@ -3,7 +3,7 @@
     3  pwd
     4  pwd
     5  ls
-    6  git --version
+    6  git --versionmm
     7  ls
     8  pwdd
     9  pwd
